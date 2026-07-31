@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootsrap webpage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+<style>
+   
+
+    .navbar {
+        background-color: #f8f8f8;
+        height: 80px;
+        color: #777;
+        position: sticky;
+        top:0;
+    }
+    /* .pos{
+position:fixed;
+        top:0px;
+    } */
+
+    .logo {
+        width: 70%;
+    }
+
+    .navitems {
+        width: 30%;
+    }
+
+    .navbar a {
+        text-decoration: none;
+        color: #777;
+        padding: 30px;
+    }
+
+    .home {
+        height: 600px;
+        background-color: #1abc9c;
+        text-align: center;
+    }
+
+    h4 {
+        color: #ffffff;
+        padding: 70px;
+    }
+
+    .home img {
+        border-radius: 50%;
+    }
+
+    .about {
+        height: 400px;
+        background-color: #474e5d;
+        color: #ffffff;
+        text-align: center;
+    }
+
+    p {
+        font-size: 16px;
+        margin: 0 100px;
+    }
+
+    .btn {
+        color: #333;
+        background-color: #fff;
+        border-color: #ccc;
+        margin-top: 50px;
+        padding: 10px 35px;
+    }
+
+    .btn:hover {
+        background-color: #333;
+        color: #fff;
+        border-color: #ccc;
+    }
+    .grid_container{
+        display: grid;
+        grid-template-columns: auto auto auto;
+    }
+    .grid_items p{
+        text-align: center;
+        margin: 0px 0px 25px 0px;
+        line-height: 3px;
+        color: #555555;
+        font: 15px Montserrat, sans-serif;
+    }
+    .grid_items {
+        padding: 15px;
+    }
+    .Where h4{
+        color:#474e5d;
+        text-align: center;
+    }
+    .Where img{
+        width: 100%;
+    }
+    .footer{
+        height: 200px;
+        background-color: #2f2f2f;
+        color: #fff;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .footer p {
+    font-size: 16px;
+    padding: 80px;
+}
+.footer a {
+    color: #337ab7;
+    text-decoration: none;
+}
+</style>
+
+<body>
+    <div class="webpage">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="">Me</a>
+                </div>
+                <div class="navitems">
+                    <a href="">WHO</a>
+                    <a href="">WHAT</a>
+                    <a href="">WHERE</a>
+                </div>
+            </div>
+        <div class="home">
+            <h4>Who Am I?</h4>
+            <img src="https://www.w3schools.com/bootstrap/bird.jpg" alt="img" width="200px" height="200px">
+            <h4>I'm an adventurer</h4>
+        </div>
+        <div class="about">
+            <h4>What Am I?</h4>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis perferendis rerum natus fuga.
+                Obcaecati odio porro officiis commodi et, sapiente omnis ducimus perspiciatis consequuntur veritatis non
+                unde aliquam magni quia!</p>
+            <button class="btn">search</button>
+        </div>
+        <div class="Where">
+            <h4>Where To Find Me?</h4>
+            <div class="grid_container">
+                <div class="grid_items">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <img src="https://www.w3schools.com/bootstrap/birds1.jpg" alt="img" ">
+                </div>
+                <div class="grid_items">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas cum asperiores qui quos esse,amet obcaecati eos natus quia debitis.</p>
+                    <img src="https://www.w3schools.com/bootstrap/birds2.jpg" alt="img" ">
+                </div>
+                <div class="grid_items">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas cum asperiores qui quos esse,amet obcaecati eos natus quia debitis.</p>
+                    <img src="https://www.w3schools.com/bootstrap/birds3.jpg" alt="img" ">
+                </div>
+            </div>
+        </div>
+<div class="footer">
+    <p>Bootstrap Theme Made By <a href="https://www.w3schools.com/">www.w3schools.com</a></p>
+</div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+/* .page ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.page li{
+    padding: 10px;
+    display:inline;
+}
+.page a{
+text-decoration: none;
+color: black;
+padding: 10px ;
+}
+.active{
+    background-color: aquamarine;
+} */
+.page-link.active {
+    background-color: blueviolet;
+}

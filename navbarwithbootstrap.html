@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar with Flex</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        /* .navbar {
+            display: flex;
+            width: 100%;
+            height: 60px;
+            background-color: cadetblue;
+            align-items: center;
+            text-align: center;
+        }  */
+
+        .logo {
+            width: 20%;
+        }
+
+        .menu {
+            width: 40%;
+            display: inline;
+        }
+
+        .search {
+            width: 20%;
+        }
+
+        .menu ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu li {
+            display: inline;
+            padding: 20px;
+        }
+
+        input {
+            border: none;
+            border-radius: 5px;
+            width: 250px;
+            height: 30px;
+            padding-left: 10px;
+        }
+
+        /* .options {
+            width: 20%;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        } */
+
+        .profile,
+        .wishlist,
+        .cart {
+            width: 33.3%;
+        }
+
+        .profile p,
+        .wishlist p,
+        .cart p {
+            margin: 5px;
+            font-size: 15px;
+        }
+        .dropdown{
+            position: relative;
+            display: inline-block; 
+        }
+        .Dropdown_child{
+            position: absolute;
+            align-items: center;
+            display: none;
+            background-color: cornflowerblue;
+        }
+        .Dropdown_child li{
+            padding: 10px;
+        }
+        .dropdown:hover .Dropdown_child{
+            display: block;
+        } 
+    </style>
+</head>
+
+<body>
+    <div class="navbar d-flex">
+        <div class="logo">
+            <img src="beach.jpg" alt="img" width="70px" height="40px">
+        </div>
+        <div class="menu d-flex">
+            <ul class="child d-flex">
+                <li><a href="">Men</a></li>
+                <li><a href="">Women</a></li>
+                <li><a href="">Kids</a></li>
+                <li><a href="">Fashion</a></li>
+                <li>
+                    <div class="dropdown">
+                        <a href="">Men</a>
+                        <div class="Dropdown_child">
+                            <ul>
+                                <li>T-shirts</li>
+                                <li>shirts</li>
+                                <li>trousers</li>
+                                <li>pants</li>
+                                <li>jeans</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" value="search">
+        </div>
+        <div class="options d-flex">
+            <div class="profile">
+                <img src="icon.png" alt="" img width="20px" height="20px">
+                <p>Profile</p>
+            </div>
+            <div class="wishlist">
+                <img src="icon.png" alt="" img width="20px" height="20px">
+                <p>Wishlist</p>
+            </div>
+            <div class="cart">
+                <img src="icon.png" alt="" img width="20px" height="20px">
+                <p>cart</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

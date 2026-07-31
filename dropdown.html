@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown</title>
+    <style>
+        .Dropdown_parent {
+            position: relative;
+            display: inline-block;
+        }
+
+        .Dropdown_child {
+            background-color: rgb(162, 185, 234);
+            width: 145px;
+            position: absolute;
+            display: none;
+        }
+
+        .Dropdown_parent:hover .Dropdown_child {
+            display: block;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+        }
+
+        .btn {
+            border: none;
+            background-color: cornflowerblue;
+            border-radius: 5px;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <!--dropdown-->
+    <div class="Dropdown_parent">
+        <input class="btn"="button" value="sort by: Recommended" />
+        <div class="Dropdown_child">
+            <ul>
+                <li>what's new</li>
+                <li>popularity</li>
+                <li>trending</li>
+                <li>latest</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .grid_container {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+        }
+
+        .left {
+            width: 15%;
+            height: 800px;
+            float: left;
+        }
+
+        .right {
+            width: 85%;
+            height: 800px;
+            float: right;
+        }
+
+        .left_section{
+            width: 70%;
+            float: left;
+        }
+        .right_section{
+            width: 30%;
+            float: right;
+        }
+
+        @media screen and (max-width:1200px) {
+            .grid_container {
+                display: grid;
+                grid-template-columns: auto auto auto auto;
+            }
+            
+        }
+
+        @media screen and (max-width:992px) {
+            .grid_container {
+                display: grid;
+                grid-template-columns: auto auto auto;
+            }
+            .left_section{
+            width: 60%;
+            float: left;
+        }
+        .right_section{
+            width: 40%;
+            float: right;
+        }
+        }
+
+        @media screen and (max-width:768px) {
+            .grid_container {
+                display: grid;
+                grid-template-columns: auto auto;
+            }
+            .left_section{
+            width: 100%;
+            float: left;
+        }
+        .left{
+            height: auto;
+        }
+        .right{
+            height: auto;
+        }
+        .right_section{
+            width: 100%;
+            float: right;
+        }
+       
+
+        }
+
+        @media screen and (max-width:576px) {
+            .grid_container {
+                display: grid;
+                grid-template-columns: auto;
+            }
+            .left_section{
+            width: 100%;
+            float: left;
+        }
+        .right_section{
+            width: 100%;
+            float: right;
+        }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="left"></div>
+    <div class="right">
+        <div class="grid_container">
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit </p>
+                <p><b>price</b></p>
+            </div>
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit</p>
+                <p>price</p>
+            </div>
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit </p>
+                <p>price</p>
+            </div>
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit</p>
+                <p>price</p>
+            </div>
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit </p>
+                <p>price</p>
+            </div>
+            <div class="grid_items">
+                <img src="https://cdn.shopify.com/s/files/1/2006/0601/files/d37d25c5-864d-415b-850e-4405b25159d6.jpg?v=1724936848"
+                    alt="img" width="200px" height="300px">
+                <p><b>Kurta set</b></p>
+                <p>Lorem ipsum, dolor sit </p>
+                <p>price</p>
+            </div>
+        </div>
+    </div>
+<div class="sections">
+    <div class="left_section">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum distinctio deserunt fugiat facere odit error maxime magnam sint commodi odio impedit repudiandae reiciendis, dolores similique debitis. Similique id eaque autem eveniet, sequi, illo distinctio voluptas tempora, voluptate nisi aperiam maiores magni expedita. Am fugiat ullam? Odio quam fugiat modi dolorum incidunt officia veniam cupiditate, corrupti nulla quisquam placeat, sed accusamus, soluta aliquam numquam voluptatibus vel iure quos maxime? Quaerat commodi nostrum quis?</p>
+
+    </div>
+    <div class="right_section">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis, odit saepe id voluptatibus reprehenderit rerum voluptates blanditiis atque ex voluptate doloribus! Vero, illo cupiditate laborum quis odit velit fugit eius minus pariatur esse nemo, officiis adipisci porro enim, autem magnam?</p>
+    </div>
+</div>
+</body>
+
+</html>

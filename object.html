@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+</head>
+
+<body>
+    <script>
+        let person = {
+            name: "Likitha",
+            age: 30,
+            course: "React"
+        }
+        let a = Object.keys(person);
+        document.write(a);
+        let b = Object.values(person);
+        document.write(b);
+        let c = Object.entries(person);
+        document.write(c);
+        const cart = {
+            a: 1,
+            b: "red",
+            c: "pink",
+        };
+        const update = {
+            a: 5,
+            c: "green",
+            d: "white"
+        };
+        const f = Object.assign(cart, update);
+        document.write(f.a, f.b, f.c, f.d);
+
+        const w = person.hasOwnProperty("gender")
+        document.write(w);
+        const q = person.hasOwnProperty("name")
+        document.write(q);
+        let details = {
+            name: "likitha",
+            age: 30,
+        };
+        details.age=32;
+        document.write(details.name , details.age);
+        Object.freeze(details);
+         details.age=30;
+             document.write(details.name , details.age);
+
+            
+    </script>
+</body>
+
+</html>
