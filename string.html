@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string</title>
+</head>
+
+<body>
+    <script>
+        const text = "HilloLikitha#@$";
+        document.write(text.length);
+        // charAt displays the position of particular character
+        document.write(text.charAt(7));
+        // concat- merges two r more strings
+        const str1 = "likitha";
+        const str2 = "reddy";
+        const str3 = "dandu";
+        const output1 = str1.concat(str2);
+        document.write(output1);
+        const output2 = str1.concat(str2, str3);
+        document.write(output2);
+        const output3 = text.substring(5, 9);
+        document.write(output3); //displays {0,1,2,3,4,...} o/p : lik
+        const output4 = text.indexOf("i"); //displays first time occuring of "i" in which position
+        document.write(output4);
+        const output5 = text.lastIndexOf("i");//displays last time occuring of "i" in which position
+        document.write(output5);//8
+        const up = "likitha"
+        document.write(up.toUpperCase());//LIKITHA
+        const low = "LIKITHA"
+        document.write(low.toLowerCase());//likitha
+        const tr = "    hi Likitha    ";
+        document.write(tr.trim());//removes starting and ending white spaces
+         document.write(text.replace("Likitha","Pavan"));//replaces 
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

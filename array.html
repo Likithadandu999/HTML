@@ -17,11 +17,20 @@
     // document.write(fruits);
     // fruits.unshift("red","bleu");
     //  document.write(fruits);
-     let numbers=["likitha","20","manvik","deethya"];
-     document.write(numbers);
-     let sliceNumbers=numbers.slice(0,4);
-      document.write(sliceNumbers);
-
+   //   let numbers=["likitha","20","manvik","deethya"];
+   //   document.write(numbers);
+   //   let sliceNumbers=numbers.slice(0,4);
+   //    document.write(sliceNumbers);
+let num=[1,2,3,4];
+num.forEach((x) => {
+   document.write(x*x);
+})
+let nums=[1,2,3,4,5,6];
+let op= nums.filter((x)=> x % 2 == 0);
+document.write(op);
+let numbers = [1,2,3,4,5];
+let even = numbers.map((x) => x *x);
+document.write(even);
    </script> 
 </body>
 </html>
