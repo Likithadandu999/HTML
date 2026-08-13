@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>function</title>
+  </head>
+
+  <body>
+    <script>
+      //function with parameters
+      function add() {
+        let a = 1;
+        let b = 2;
+        let c = a + b;
+        document.write(c);
+      }
+      add();
+
+      //function without parameters
+      function sub(x, y) {
+        let v = x - y;
+        document.write(v);
+      }
+      sub(20, 10);
+
+      //function with default parameters
+      function mul(q = 10, w = 2) {
+        let e = q * w;
+        document.write(e);
+      }
+      mul();
+      function mul(q, w = 2) {
+        let e = q * w;
+        document.write(e);
+      }
+      mul(30);
+      function mul(q, w = 2) {
+        let e = q * w;
+        document.write(e);
+      }
+      mul(30, 4);
+      //function with global variable
+      let u = 10;
+      let i = 20;
+      function div() {
+        let r = u / i;
+        document.write(r);
+      }
+      div();
+      //function with return
+      function addition() {
+        return u + i;
+      }
+      document.write(addition());
+
+      //arrow funtion
+      const subtraction = () => {
+        let u = 10;
+        let i = 20;
+        return u - i;
+      };
+      document.write(subtraction());
+
+      const multiplication = (u, i) => {
+        return u * i;
+      };
+      document.write("<br>" + multiplication(10, 20));
+      document.write("<br>" + multiplication(0, 20) + "<br>");
+
+      //   let info = {};
+      //   const student_details = () => {
+      //     let a = prompt("enter number of students:");
+      //     for (i = 0; i < a; i++) {
+      //       let name = prompt("enter student name");
+      //       let marks = prompt("enter student marks");
+      //       info.sn = name;
+      //       info.sm = marks;
+      //       document.write(info.sn);
+      //       document.write(info.sm);
+      //     }
+      //   };
+      //   student_details();
+      
+      let places = [];
+      const travel = () => {
+        let b = prompt("how many places you want to visit:");
+        for (i = 0; i < b; i++) {
+          let c = prompt("enter place name:");
+          let d = prompt("type of journey");
+          places.push(c, d);
+        }
+          document.write(places);
+      };
+      travel();
+    </script>
+  </body>
+</html>
